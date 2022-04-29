@@ -1,6 +1,5 @@
 # IDE
 .idea
-.vscode
 
 # Node
 node_modules
@@ -12,3 +11,4 @@ node_modules
 backstop_data
 dist
 .cache
+config.bat
